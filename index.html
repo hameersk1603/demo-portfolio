@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hameer Shaik | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+    }
+
+    /* ===== Header ===== */
+    header {
+      width: 100%;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(270deg,black, white);
+      padding: 15px 30px;
+    }
+
+    .top h2 {
+      font-size: 22px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .nav {
+      display: flex;
+      gap: 40px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: white;
+      transition: color 0.3s;
+    }
+
+    .nav a:hover {
+      color: #111;
+    }
+
+    /* ===== Hero Section ===== */
+    .art {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      width: 100%;
+      min-height: 600px;
+      background-color: white;
+      padding: 40px;
+    }
+
+    .art img {
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s;
+    }
+
+    .art img:hover {
+      transform: scale(1.05);
+    }
+
+    .intro {
+      max-width: 800px;
+      max-height: 600px;
+      text-align: center;
+    }
+
+    .intro h3 {
+      font-size: 20px;
+      margin-bottom: 5px;
+      color: #666;
+    }
+
+    .intro h1 {
+      font-size: 45px;
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    .intro h2 {
+      font-size: 18px;
+      color: #444;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    .intro button {
+      width: 160px;
+      height: 50px;
+      margin: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      border-radius: 25px;
+      border: none;
+      background: linear-gradient(90deg,white,black);
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .intro button:hover {
+      background: linear-gradient(360deg, white,black);
+      opacity: 0.9;
+      color: black;
+      transform: scale(1.05);
+    }
+
+    .social-links {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .social-links a {
+      font-size: 32px;
+      color: #444;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    .social-links a:hover {
+      color: hotpink;
+      transform: scale(1.2);
+    }
+
+    /* ===== About Section ===== */
+    .abo {
+      background: #f9f9f9;
+      padding: 60px 20px;
+      text-align: center;
+      padding:100px;
+    }
+
+    .abo h3 {
+      font-size: 18px;
+      color: grey;
+      margin-bottom: 5px;
+    }
+
+    .abo h1 {
+      font-size: 40px;
+      color: black;
+      margin-bottom: 40px;
+    }
+
+    .about-container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 40px;
+      flex-wrap: wrap;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .about-container img {
+      width: 300px;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .exp {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .exp .ep {
+      flex: 1;
+      min-width: 200px;
+      max-width: 250px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      background-color: white;
+      color: black;
+      padding: 20px;
+      border-radius: 20px;
+      border: 1px solid grey;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .exp .ep i {
+      font-size: 35px;
+      color: green;
+    }
+
+    .exp .ep:hover {
+      border-color: rgb(11, 11, 11);
+    }
+
+    .dat {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      line-height: 1.6;
+      text-align: justify;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ===== Skills Section ===== */
+    aside {
+      height:750px;
+      background-color: #f3f2f2;
+      padding: 50px 0;
+    }
+
+    .ski {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .ski h3 {
+      color: grey;
+      text-align: center;
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+
+    .ski h1 {
+      font-size: 40px;
+      text-align: center;
+      color: black;
+      margin-bottom: 30px;
+    }
+
+    .ski .exp {
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .ski .ep {
+      max-width: 450px;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      padding: 20px;
+      gap: 15px;
+      height: auto;
+      background-color: white;
+    }
+
+    .ski .ep div {
+      font-size: 15px;
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      margin-bottom: 5px;
+    }
+
+    .ski .ep div i {
+      font-size: 18px;
+      color: gold;
+    }
+
+    .ski .ep div h2,
+    .ski .ep div span {
+      margin: 0;
+    }
+
+    .ski .ep b {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .ski .ep p {
+      margin: 5px 0;
+    }
+    /* ===== Projects ===== */
+    
+    main {
+  background-color: white;
+  padding: 80px;
+  height:900px;
+}
+
+.he {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.he h2 {
+  font-size: 30px;
+  color: black;
+}
+
+.he h1 {
+  font-size: 60px;
+  color: grey;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card1 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns first row */
+  gap: 70px;
+  width: 100%;
+  margin: auto;
+}
+
+.ma {
+  background-color: lightgrey;
+  background-size: cover;
+  background-position: center;
+  border-radius: 30px;
+  border: 2px solid rgb(88, 87, 87);
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* Push content to bottom */
+  align-items: center;
+  text-align: center;
+  padding-bottom: 20px; /* Space from bottom */
+}
+
+.ma h2 {
+  color: hotpink;
+  margin-bottom: 190px;
+  margin-left: -250px;
+}
+.ma button {
+  margin-bottom: -45px;
+  padding: 13px 46px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, black,white);
+  color: white;
+  opacity: 0.9;
+  font-weight: bold;
+}
+.ma button:hover{
+   background: linear-gradient(360deg, white,black);
+      opacity: 1.9;
+      color: black;
+      transform: scale(1.05);
+}
+footer {
+  width:100%;
+  height:800px;
+  background-color: rgb(229, 180, 175);
+ margin-top: 0px;
+ padding:110px;
+ }
+ .pho{
+  width:100%;
+  height:590px;
+  background-color: white;
+ }
+ .mes{
+
+  width:54%;
+  height:300px;
+  padding:2px;
+ }
+ .mes h1{
+   font-size:60px;
+   font-family:Cambria, Cochin, Georgia, Time, 'Times New Roman', serif;
+   color:rgb(205, 65, 65);
+   align-items: center;
+   margin-top:-70px;
+   margin-left:100px;
+   padding:40px;
+ }
+ .mes h3{
+     font-size:25px;
+   font-family:Cambria, Cochin, Georgia, Time, 'Times New Roman', serif;
+   color:rgb(205, 65, 65);
+   align-items: center;
+   margin-left:160px;
+ }
+ .mes p{
+  padding:20px;
+       font-size:25px;
+   font-family:Cambria, Cochin, Georgia, Time, 'Times New Roman', serif;
+   color:rgb(37, 35, 35);
+   align-items: center;
+   margin-left:90px;
+ }
+ .ss{
+  width:45%;
+  background-color:white;
+  height:360px;
+  margin-top:-290px;
+  background-color: rgb(229, 180, 175);
+  margin-left: 700px;
+  border-radius: 10px;;
+  border:2px solid grey;
+  padding:10px;
+ }
+ .ss .fir{
+  display: grid;
+  grid-template-columns: repeat(2, 2fr);
+  gap:30px;
+  line-height:-10px;
+  width:90%;
+  font-size: 15px;
+ }
+.fir input{
+  margin-top:-25px;
+  height:40px;
+  border-radius:10px;
+  color:white;
+  border:2px   solid black;
+}
+.ss .em{
+width:90%;
+padding:10px;
+}
+.em label{
+  font-size:15px;
+  padding:10px;
+}
+.em input{
+  width:100%;
+  height:50px;
+  color:white;
+  border-radius: 10px;
+  border:2px   solid black;
+}
+.ss .ge{
+width:100%;
+padding:10px;
+
+}
+.ge label{
+  font-size:15px;
+  padding:10px;
+}
+.ge input{
+  
+  width:90%;
+  height:100px;
+  color:white;
+  border-radius: 10px;
+  border:2px   solid black;
+}
+.ss .ed{
+width:100%;
+
+padding:10px;
+}
+.ed button{
+  margin-left:380px;
+  width:130px;
+  background-color: green;
+  border-radius:30px;
+  color:white;
+  font-size:16px;
+  height:40px;
+}
+.ww{
+  background-color:rgb(229, 180, 175);
+  width:40%;
+  height:180px;
+border-radius:20px;
+border:2px solid grey;
+  margin-top:-100px;
+  margin-left: 60px;;
+  
+ }
+ .ema{
+  color:black;
+  font-style: bold;
+  padding:10px;
+  font-size:25px;
+  margin-left: 20px;;
+ }
+ .ema a{
+  color:black;
+  margin-left:30px;
+ 
+ }
+ .ema a:hover{
+  color:blue;
+ }
+ .co{
+  font-size: 13px;
+  width:50%;
+  padding-top:70px;
+  margin-left:700px;
+ }
+ </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="top">
+      <h2 style="color:black;font-size:30px;padding:10px">Hameer shaik </h2>
+      <div class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#port">Skills</a>
+        <a href="#pro">Projects</a>
+        <a href="#con">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <article class="art" id="home">
+    <div class="intro">
+      <h3>HELLO, I'm</h3>
+      <h1>Hameer Shaik</h1>
+      <h2>“I am a passionate Java Full Stack Developer and a fresher eager to upskill while contributing effectively to your company’s growth.”</h2>
+      <a href="Document from Hameer.pdf" download>
+        <button onclick="downloadCV()">Download CV</button>
+      </a>
+      <a href="#con">
+      <button>Contact Info</button></a>
+
+      <!-- Social Links -->
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/hameer-shaik-8b0181314" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/yourusername" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </article>
+
+  <!-- About Section -->
+  <section class="abo" id="about">
+    <h3>Get To Know More</h3>
+    <h1>ABOUT ME</h1>
+    <div class="about-container">
+      <img src="main2.jpg" alt="About Me">
+      <div class="about-content">
+        <div class="exp">
+          <span class="ep">
+            <i class="fas fa-graduation-cap"></i>
+            <b>Education</b>
+            <p>Bachelor's Degree</p>
+            <p>in Computer Science</p>
+          </span>
+          <span class="ep">
+            <i class="fas fa-briefcase"></i>
+            <b>Experience</b>
+            <p>Jr. Full Stack Developer(unpaid)</p>
+            <p>AI Intern at AICTE(unpaid)</p>
+          </span>
+        </div>
+        <div class="dat">
+          <p>I am Hameer Shaik, a passionate computer science professional specializing in Full Stack Development and Artificial Intelligence. Skilled in Java, Python, C++, React, Node.js, and MongoDB, I have experience developing responsive applications and implementing RESTful APIs during my internship at BlackBucks Pvt. Ltd. As an AI Intern at AICTE, I contributed to secure and scalable government web applications, focusing on performance optimization and API integration.</p>
+          <p>I hold certifications in Java Full Stack Development, Machine Learning, Cloud Computing, and IoT with AI, and have built impactful projects like an AI-powered Fitness Tracker and CarveBody fitness platform. Beyond technical skills, I served as Coordinator of the CSI Club, leading workshops, hackathons, and coding competitions, which strengthened my leadership and communication abilities.</p>
+          <p>Curious and motivated, I strive to leverage my expertise in Full Stack and AI to build innovative, real-world solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <aside id="port">
+    <div class="ski">
+      <h3>Get To Know More</h3>
+      <h1>Experience/Skills</h1>
+      <div class="exp">
+        <!-- Frontend -->
+        <span class="ep">
+          <b style="color:red;">Frontend Development</b>
+          <div><h2>HTML</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+          <div><h2>CSS</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span></div>
+          <div><h2>JavaScript</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+          <div><h2>Bootstrap</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+          <div><h2>React</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span></div>
+        </span>
+        <!-- Backend -->
+        <span class="ep">
+          <b style="color:red;">Backend Development</b>
+          <div><h2>Java</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+          <div><h2>Springboot</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span></div>
+          <div><h2>MicroServices</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span></div>
+          <b style="color:red;">Database</b>
+          <div><h2>SQL</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+          <div><h2>PL/SQL</h2><span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+        </span>
+        <!-- Certifications -->
+        <span class="ep">
+          <b style="color:red;">Certifications</b>
+          <div><h2>Programming in JAVA, Introduction to DBMS</h2><span>NPTEL</span></div>
+          <div><h2>Machine Learning</h2><span>AWS Academy</span></div>
+          <div><h2>Cloud Computing</h2><span>Google Cloud Skill Boost</span></div>
+        </span>
+      </div>
+    </div>
+  </aside>
+
+  <main id="pro">
+  <div class="he">
+    <h2>Browse My Recent</h2>
+    <h1>Projects</h1>
+  </div>
+
+  <div class="card1">
+    <div class="ma" style="background-image: url('2.jpg');">
+      <h2>Frontend(HTML+CSS+JS)</h2>
+      <a href="exp.html" target="_blank">
+    <button>Open</button>
+</a>
+    </div>
+    <div class="ma" style="background-image: url('4.jpg');">
+      <h2>Project 2</h2>
+      
+      <button>RUN</button>
+    </div>
+    <div class="ma" style="background-image: url('5.jpg');">
+      <h2>Project 3</h2>
+      <button>RUN</button>
+    </div>
+    <div class="ma" style="background-image: url('11.jpg');">
+      <h2>Project 4</h2>
+      <button>RUN</button>
+    </div>
+    <div class="ma" style="background-image: url('download.jpg');">
+      <h2>Project 5</h2>
+      <button>RUN</button>
+    </div>
+  </div>
+</main>
+
+<footer id="con">
+  <div class="pho">
+    <h1 style="color:grey;padding:20px;margin-left:800px;font-size:60px;"
+    >Contact Me</h1>
+  <div class="mes">
+    <h1>Get in Touch</h1>
+    <h3>I'd like to hear from you!</h3>
+    <p>If you have any inquiries or just want to <br>hi,please use the contact form!</p>
+  </div> 
+  <div class="ss">
+    <div class="fir">
+  <label >First Name</label>
+   <label >Last Name</label>
+     <input type="text">
+  <input type="text">
+  </div>
+  <div class="em">
+    <label >Email*</label><br>
+  <input type="text">
+  </div>
+  <div class="ge">
+    <label >Message</label><br>
+  <input type="text">
+  </div>
+  <div class="ed">
+    <button>Send</button>
+  </div>
+    </div>
+    
+  <div class="ww">
+    <div class="ema">
+      <p>Email via:</p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <span>
+      <a href="hameersk1612@gamil.com">hameersk1612@gmail.com</a></span>
+    </div>
+    <div class="ema">
+      <p>Social-Media:</p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <span>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+  <a href="#"><i class="fa-brands fa-facebook"></i></a>
+  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+  <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+      </span>
+    </div>
+
+    </div>
+  
+  </div></div>
+  <div class="co"><p>&#169;CopyRights 2025 Shaik Hameer ALL RIGHTS RESERVED</p></div>
+
+</footer>
+  
+</body>
+</html>
